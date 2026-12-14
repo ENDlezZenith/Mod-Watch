@@ -1,13 +1,11 @@
 # Mod-Watch
 
-Tells you when your Minecraft mod lists are ready for a new version. It checks
-Modrinth and optionally CurseForge once a day with GitHub Actions (since CurseForge checks require your own API key), then reports
-through GitHub Issues.
+Tells you when your Minecraft mod lists are ready for a new version. It checks Modrinth and optionally CurseForge periodically with GitHub Actions (since CurseForge checks require your own API key), then reports through GitHub Issues.
 
 ## Setup
 
 1. Create your own copy: **Use this template**.
-2. Edit the example `client.yml` in the repository root, or add more `.yml` files there.
+2. Edit the example `client.yml` or `server.yml` in the repository root, or add more `.yml` or `.yaml` files there.
 3. Open **Actions → Mod watch → Run workflow**.
 4. Check the **Issues** tab. There is one issue per list and Minecraft version.
 
@@ -17,8 +15,7 @@ for each mod; the other source is tried if a project or compatible file is not
 found (CurseForge is skipped as a fallback when no API key is set). Using
 `preferred_method: curseforge` requires a
 `CURSEFORGE_API_KEY` repository secret under Settings → Secrets and variables →
-Actions → Secrets. Generate a key in the
-[CurseForge for Studios console](https://console.curseforge.com/).
+Actions → Secrets. Generate a key in [CurseForge for Studios console](https://console.curseforge.com/).
 
 For a one-off source choice, prefix an entry in `mods` with `curseforge:` or
 `modrinth:`. An explicit prefix checks

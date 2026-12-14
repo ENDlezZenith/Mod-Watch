@@ -4,68 +4,68 @@ target: "26.4" # "latest" or a fixed version like "26.4"
 preferred_method: modrinth # modrinth or curseforge
 
 mods:
-  - appleskin # AppleSkin
-  - better-mount-hud # Better Mount HUD
-  - bettergrassify # BetterGrassify
-  - cape-provider # Cape Provider
-  - carpet # Carpet Mod
-  - carpet-org-addition # Carpet Org Addition
-  - carpet-tis-addition # Carpet TIS Addition
-  - chat-heads # Chat Heads
-  - chloride # Chloride
-  - chunky # Chunky
-  - client-commands # Client Commands
-  - clientsort # ClientSort
-  - cloth-config # Cloth Config v26.3
-  - commandkeys # CommandKeys
-  - c2me-fabric # Concurrent Chunk Management Engine
-  - continuity # Continuity
-  - controlling # Controlling
-  - enhanced-attack-indicator-reborn # Enhanced Attack Indicator Reborn
-  - fabric-api # Fabric API
-  - zfastnoise # Fast Noise
-  - zfastsurface # Fast Surface
-  - fastquit # FastQuit
-  - ferrite-core # FerriteCore
-  - immediatelyfast # ImmediatelyFast
-  - inventoryhudplus # Inventory HUD +
-  - iris # Iris
-  - item-scroller # Item Scroller
-  - ixeris # Ixeris
-  - jade # Jade
-  - jei # Just Enough Items
-  - krypton # Krypton
-  - language-reload # Language Reload
-  - let-me-click-and-send # Let Me Click And Send
-  - litematica # Litematica
-  - litematica-server-paster # Litematica Server Paster
-  - lithium # Lithium
-  - malilib # MaLiLib
-  - zmaterial-rule-compiler # Material Rule Compiler
-  - mezzconfig # MezzConfig
-  - mezzconfiggui # MezzConfig GUI
-  - minihud # MiniHUD
-  - modmenu # Mod Menu
-  - neat # Neat
-  - no-chat-reports # No Chat Reports
-  - paginatedadvancements # Paginated Advancements
-  - ping-view # Ping View
-  - placeholder-api # Placeholder API
-  - rrls # Remove Reloading Screen
-  - replaymod # Replay Mod
-  - resourceful-config # Resourcefulconfig
-  - scalablelux # ScalableLux
-  - searchables # Searchables
-  - sodium # Sodium
-  - structure-layout-optimizer # Structure Layout Optimizer
-  - syncmatica # Syncmatica
-  - tweakermore # TweakerMore
-  - tweakeroo # Tweakeroo
-  - vmp-fabric # Very Many Players
-  - worldedit # WorldEdit
-  - worldedit-cui # WorldEditCUI
-  - xaeros-minimap # Xaero's Minimap
-  - xaeros-world-map # Xaero's World Map
-  - zconfig # ZConfig
-  - gca # gugle-carpet-addition-Wrapper
-  - spark # spark
+  - appleskin
+  - better-mount-hud
+  - bettergrassify
+  - cape-provider
+  - carpet
+  - carpet-org-addition
+  - carpet-tis-addition
+  - chat-heads
+  - chloride
+  - chunky
+  - client-commands
+  - clientsort
+  - cloth-config
+  - commandkeys
+  - c2me-fabric
+  - continuity
+  - controlling
+  - enhanced-attack-indicator-reborn
+  - fabric-api
+  - zfastnoise
+  - zfastsurface
+  - fastquit
+  - ferrite-core
+  - immediatelyfast
+  - inventoryhudplus
+  - iris
+  - item-scroller
+  - ixeris
+  - jade
+  - jei
+  - krypton
+  - language-reload
+  - let-me-click-and-send
+  - litematica
+  - litematica-server-paster
+  - lithium
+  - malilib
+  - zmaterial-rule-compiler
+  - mezzconfig
+  - mezzconfiggui
+  - minihud
+  - modmenu
+  - neat
+  - no-chat-reports
+  - paginatedadvancements
+  - ping-view
+  - placeholder-api
+  - rrls
+  - replaymod
+  - resourceful-config
+  - scalablelux
+  - searchables
+  - sodium
+  - structure-layout-optimizer
+  - syncmatica
+  - tweakermore
+  - tweakeroo
+  - vmp-fabric
+  - worldedit
+  - worldedit-cui
+  - xaeros-minimap
+  - xaeros-world-map
+  - zconfig
+  - gca
+  - spark
