@@ -22,7 +22,7 @@ jobs:
         uses: astral-sh/setup-uv@v7
 
       - name: Check mod lists
-        run: uv run --python 3.12 --with pyyaml check.py
+        run: uv run --python 3.12 --with pyyaml mod-watch.py
         env:
           GITHUB_TOKEN: ${{ github.token }}
           CURSEFORGE_API_KEY: ${{ secrets.CURSEFORGE_API_KEY }}
