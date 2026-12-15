@@ -78,13 +78,13 @@
         "slug": "client-commands",
         "source": "modrinth",
         "status": "ready",
-        "version": "2.17"
+        "version": "2.17.1"
       },
       "clientsort": {
         "slug": "clientsort",
         "source": "modrinth",
         "status": "ready",
-        "version": "3.105.0-beta.1+26.4-rc-1"
+        "version": "3.105.0-beta.2+26.4"
       },
       "cloth-config": {
         "slug": "cloth-config",
@@ -137,8 +137,8 @@
       "gca": {
         "slug": "gca",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "v2.12.11+build.107"
       },
       "immediatelyfast": {
         "slug": "immediatelyfast",
@@ -168,7 +168,7 @@
         "slug": "ixeris",
         "source": "modrinth",
         "status": "ready",
-        "version": "4.7.0+26.4-fabric"
+        "version": "4.7.1+26.4-fabric"
       },
       "jade": {
         "slug": "jade",
@@ -180,7 +180,7 @@
         "slug": "jei",
         "source": "modrinth",
         "status": "ready",
-        "version": "32.3.0.7"
+        "version": "32.4.0.8"
       },
       "krypton": {
         "slug": "krypton",
@@ -228,7 +228,7 @@
         "slug": "mezzconfig",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.7.3"
+        "version": "0.7.4"
       },
       "mezzconfiggui": {
         "slug": "mezzconfiggui",
@@ -366,13 +366,13 @@
         "slug": "xaeros-minimap",
         "source": "modrinth",
         "status": "ready",
-        "version": "fabric-26.4-26.6.3"
+        "version": "fabric-26.4-26.6.4"
       },
       "xaeros-world-map": {
         "slug": "xaeros-world-map",
         "source": "modrinth",
         "status": "ready",
-        "version": "fabric-26.4-1.47.4"
+        "version": "fabric-26.4-1.47.5"
       },
       "zconfig": {
         "slug": "zconfig",
@@ -472,8 +472,8 @@
       "gca": {
         "slug": "gca",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "v2.12.11+build.107"
       },
       "jade": {
         "slug": "jade",
@@ -485,7 +485,7 @@
         "slug": "jei",
         "source": "modrinth",
         "status": "ready",
-        "version": "32.3.0.7"
+        "version": "32.4.0.8"
       },
       "krypton": {
         "slug": "krypton",
@@ -515,7 +515,7 @@
         "slug": "mezzconfig",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.7.3"
+        "version": "0.7.4"
       },
       "no-chat-reports": {
         "slug": "no-chat-reports",
@@ -575,13 +575,13 @@
         "slug": "xaeros-minimap",
         "source": "modrinth",
         "status": "ready",
-        "version": "fabric-26.4-26.6.3"
+        "version": "fabric-26.4-26.6.4"
       },
       "xaeros-world-map": {
         "slug": "xaeros-world-map",
         "source": "modrinth",
         "status": "ready",
-        "version": "fabric-26.4-1.47.4"
+        "version": "fabric-26.4-1.47.5"
       },
       "zconfig": {
         "slug": "zconfig",
