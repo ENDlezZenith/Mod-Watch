@@ -15,7 +15,6 @@ mods:
   - chloride
   - chunky
   - client-commands
-  - clientsort
   - cloth-config
   - commandkeys
   - c2me-fabric
@@ -29,6 +28,7 @@ mods:
   - ferrite-core
   - immediatelyfast
   - inventoryhudplus
+  - inventory-management
   - iris
   - item-scroller
   - ixeris
