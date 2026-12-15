@@ -1,6 +1,6 @@
 # Mod-Watch
 
-Tells you when your Minecraft mod lists are ready for a new version. It checks Modrinth and optionally CurseForge periodically with GitHub Actions (since CurseForge checks require your own API key), then reports through GitHub Issues.
+Tells you when your Minecraft mod lists are ready for a new version. It checks Modrinth and optionally CurseForge (since CurseForge checks require your own API key) periodically with GitHub Actions, then reports through GitHub Issues.
 
 ## Setup
 
