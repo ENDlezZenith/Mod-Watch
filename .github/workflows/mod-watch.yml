@@ -30,8 +30,8 @@ jobs:
       - name: Save state
         if: ${{ !cancelled() }}
         run: |
-          [ -f state.json ] || exit 0
-          git add state.json
+          [ -f mod-watch.json ] || exit 0
+          git add mod-watch.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"

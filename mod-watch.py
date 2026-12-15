@@ -17,7 +17,7 @@ GITHUB = os.environ.get("GITHUB_API_URL", "https://api.github.com")
 CF_KEY = os.environ.get("CURSEFORGE_API_KEY", "")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 REPO = os.environ.get("GITHUB_REPOSITORY", "")
-STATE = Path("state.json")
+STATE = Path("mod-watch.json")
 
 CF_LOADERS = {"forge": 1, "fabric": 4, "quilt": 5, "neoforge": 6}
 PAGES = {"modrinth": "https://modrinth.com/mod/",
