@@ -80,12 +80,6 @@
         "status": "ready",
         "version": "2.17.1"
       },
-      "clientsort": {
-        "slug": "clientsort",
-        "source": "modrinth",
-        "status": "ready",
-        "version": "3.105.0-beta.2+26.4"
-      },
       "cloth-config": {
         "slug": "cloth-config",
         "source": "modrinth",
@@ -145,6 +139,12 @@
         "source": "modrinth",
         "status": "ready",
         "version": "1.18.0+26.4-fabric"
+      },
+      "inventory-management": {
+        "slug": "inventory-management",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "2.0.3+26.4-fabric"
       },
       "inventoryhudplus": {
         "slug": "inventoryhudplus",
