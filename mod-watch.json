@@ -78,7 +78,7 @@
         "slug": "client-commands",
         "source": "modrinth",
         "status": "ready",
-        "version": "2.17.1"
+        "version": "2.17.2"
       },
       "cloth-config": {
         "slug": "cloth-config",
@@ -156,7 +156,7 @@
         "slug": "iris",
         "source": "modrinth",
         "status": "ready",
-        "version": "1.12.4+26.4-fabric"
+        "version": "1.12.5+26.4.1-fabric"
       },
       "item-scroller": {
         "slug": "item-scroller",
@@ -216,7 +216,7 @@
         "slug": "lithium",
         "source": "modrinth",
         "status": "ready",
-        "version": "mc26.4-0.27.0-fabric"
+        "version": "mc26.4-0.27.1-fabric"
       },
       "malilib": {
         "slug": "malilib",
@@ -509,7 +509,7 @@
         "slug": "lithium",
         "source": "modrinth",
         "status": "ready",
-        "version": "mc26.4-0.27.0-fabric"
+        "version": "mc26.4-0.27.1-fabric"
       },
       "mezzconfig": {
         "slug": "mezzconfig",
