@@ -114,7 +114,7 @@
         "slug": "fabric-api",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.169.4+26.4.1"
+        "version": "0.169.5+26.4.1"
       },
       "fastquit": {
         "slug": "fastquit",
@@ -180,7 +180,7 @@
         "slug": "jei",
         "source": "modrinth",
         "status": "ready",
-        "version": "32.5.0.10"
+        "version": "32.5.0.12"
       },
       "krypton": {
         "slug": "krypton",
@@ -455,7 +455,7 @@
         "slug": "fabric-api",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.169.4+26.4.1"
+        "version": "0.169.5+26.4.1"
       },
       "fabricproxy-lite": {
         "slug": "fabricproxy-lite",
@@ -485,7 +485,7 @@
         "slug": "jei",
         "source": "modrinth",
         "status": "ready",
-        "version": "32.5.0.10"
+        "version": "32.5.0.12"
       },
       "krypton": {
         "slug": "krypton",
