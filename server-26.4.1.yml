@@ -1,6 +1,6 @@
 # One file per mod list. Copy this file to add another.
 loader: fabric # fabric, neoforge, forge, or quilt
-target: "26.4" # "latest" or a fixed version like "26.4"
+target: "26.4.1" # "latest" or a fixed version like "26.4"
 preferred_method: modrinth # modrinth or curseforge
 
 mods:
