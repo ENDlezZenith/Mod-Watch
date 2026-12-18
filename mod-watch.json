@@ -174,7 +174,7 @@
         "slug": "jade",
         "source": "modrinth",
         "status": "ready",
-        "version": "26.4.2+fabric"
+        "version": "26.4.3+fabric"
       },
       "jei": {
         "slug": "jei",
@@ -246,7 +246,7 @@
         "slug": "modmenu",
         "source": "modrinth",
         "status": "ready",
-        "version": "22.0.0-rc.1"
+        "version": "22.0.0-rc.2"
       },
       "neat": {
         "slug": "neat",
@@ -479,7 +479,7 @@
         "slug": "jade",
         "source": "modrinth",
         "status": "ready",
-        "version": "26.4.2+fabric"
+        "version": "26.4.3+fabric"
       },
       "jei": {
         "slug": "jei",
