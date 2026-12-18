@@ -1,4 +1,405 @@
 {
+  "client-26.4.1.yml": {
+    "issue": 3,
+    "key": [
+      "26.4.1",
+      [
+        "fabric"
+      ]
+    ],
+    "mods": {
+      "appleskin": {
+        "slug": "appleskin",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "3.0.10+mc26.4"
+      },
+      "better-mount-hud": {
+        "slug": "better-mount-hud",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "bettergrassify": {
+        "slug": "bettergrassify",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "c2me-fabric": {
+        "slug": "c2me-fabric",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "0.4.2-alpha.0.170+26.4.1"
+      },
+      "cape-provider": {
+        "slug": "cape-provider",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "6.1.0"
+      },
+      "carpet": {
+        "slug": "carpet",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "carpet-org-addition": {
+        "slug": "carpet-org-addition",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "1.47.0"
+      },
+      "carpet-tis-addition": {
+        "slug": "carpet-tis-addition",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "chat-heads": {
+        "slug": "chat-heads",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "1.3.5"
+      },
+      "chloride": {
+        "slug": "chloride",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "chunky": {
+        "slug": "chunky",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "client-commands": {
+        "slug": "client-commands",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "2.17.2"
+      },
+      "cloth-config": {
+        "slug": "cloth-config",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "commandkeys": {
+        "slug": "commandkeys",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "3.106.0+26.4.1"
+      },
+      "continuity": {
+        "slug": "continuity",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "controlling": {
+        "slug": "controlling",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "enhanced-attack-indicator-reborn": {
+        "slug": "enhanced-attack-indicator-reborn",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "fabric-api": {
+        "slug": "fabric-api",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "0.170.0+26.4.1"
+      },
+      "fastquit": {
+        "slug": "fastquit",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "ferrite-core": {
+        "slug": "ferrite-core",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "gca": {
+        "slug": "gca",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "immediatelyfast": {
+        "slug": "immediatelyfast",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "1.18.0+26.4-fabric"
+      },
+      "inventory-management": {
+        "slug": "inventory-management",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "inventoryhudplus": {
+        "slug": "inventoryhudplus",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "iris": {
+        "slug": "iris",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "1.12.5+26.4.1-fabric"
+      },
+      "item-scroller": {
+        "slug": "item-scroller",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "0.34.2"
+      },
+      "ixeris": {
+        "slug": "ixeris",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "4.7.1+26.4-fabric"
+      },
+      "jade": {
+        "slug": "jade",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "26.4.3+fabric"
+      },
+      "jei": {
+        "slug": "jei",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "krypton": {
+        "slug": "krypton",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "language-reload": {
+        "slug": "language-reload",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "let-me-click-and-send": {
+        "slug": "let-me-click-and-send",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "litematica": {
+        "slug": "litematica",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "0.30.1"
+      },
+      "litematica-server-paster": {
+        "slug": "litematica-server-paster",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "lithium": {
+        "slug": "lithium",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "mc26.4-0.27.1-fabric"
+      },
+      "malilib": {
+        "slug": "malilib",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "0.31.1"
+      },
+      "mezzconfig": {
+        "slug": "mezzconfig",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "0.7.5"
+      },
+      "mezzconfiggui": {
+        "slug": "mezzconfiggui",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "mc26.4-0.6.7"
+      },
+      "minihud": {
+        "slug": "minihud",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "0.42.1"
+      },
+      "modmenu": {
+        "slug": "modmenu",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "22.0.0-rc.2"
+      },
+      "neat": {
+        "slug": "neat",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "no-chat-reports": {
+        "slug": "no-chat-reports",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "Fabric-MC26.4-v2.22.0"
+      },
+      "paginatedadvancements": {
+        "slug": "paginatedadvancements",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "ping-view": {
+        "slug": "ping-view",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "placeholder-api": {
+        "slug": "placeholder-api",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "replaymod": {
+        "slug": "replaymod",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "resourceful-config": {
+        "slug": "resourceful-config",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "7.0.0"
+      },
+      "rrls": {
+        "slug": "rrls",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "5.3.0+mc26.4.1"
+      },
+      "scalablelux": {
+        "slug": "scalablelux",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "0.3.0-alpha.0.11+26.4.1"
+      },
+      "searchables": {
+        "slug": "searchables",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "sodium": {
+        "slug": "sodium",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "mc26.4-0.9.4-fabric"
+      },
+      "spark": {
+        "slug": "spark",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "structure-layout-optimizer": {
+        "slug": "structure-layout-optimizer",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "1.1.6+26.4-fabric"
+      },
+      "syncmatica": {
+        "slug": "syncmatica",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "0.3.21"
+      },
+      "tweakermore": {
+        "slug": "tweakermore",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "tweakeroo": {
+        "slug": "tweakeroo",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "0.31.2"
+      },
+      "vmp-fabric": {
+        "slug": "vmp-fabric",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "0.2.0+beta.7.239+26.4"
+      },
+      "worldedit": {
+        "slug": "worldedit",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "worldedit-cui": {
+        "slug": "worldedit-cui",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "xaeros-minimap": {
+        "slug": "xaeros-minimap",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "xaeros-world-map": {
+        "slug": "xaeros-world-map",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "zconfig": {
+        "slug": "zconfig",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "zfastnoise": {
+        "slug": "zfastnoise",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "zfastsurface": {
+        "slug": "zfastsurface",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "zmaterial-rule-compiler": {
+        "slug": "zmaterial-rule-compiler",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      }
+    }
+  },
   "client.yml": {
     "issue": 1,
     "key": [
@@ -373,6 +774,215 @@
         "source": "modrinth",
         "status": "ready",
         "version": "fabric-26.4-1.47.5"
+      },
+      "zconfig": {
+        "slug": "zconfig",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "zfastnoise": {
+        "slug": "zfastnoise",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "zfastsurface": {
+        "slug": "zfastsurface",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "zmaterial-rule-compiler": {
+        "slug": "zmaterial-rule-compiler",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      }
+    }
+  },
+  "server-26.4.1.yml": {
+    "issue": 4,
+    "key": [
+      "26.4.1",
+      [
+        "fabric"
+      ]
+    ],
+    "mods": {
+      "appleskin": {
+        "slug": "appleskin",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "3.0.10+mc26.4"
+      },
+      "bluemap": {
+        "slug": "bluemap",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "c2me-fabric": {
+        "slug": "c2me-fabric",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "0.4.2-alpha.0.170+26.4.1"
+      },
+      "carpet": {
+        "slug": "carpet",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "carpet-org-addition": {
+        "slug": "carpet-org-addition",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "1.47.0"
+      },
+      "carpet-tis-addition": {
+        "slug": "carpet-tis-addition",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "chunky": {
+        "slug": "chunky",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "fabric-api": {
+        "slug": "fabric-api",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "0.170.0+26.4.1"
+      },
+      "fabricproxy-lite": {
+        "slug": "fabricproxy-lite",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "ferrite-core": {
+        "slug": "ferrite-core",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "gca": {
+        "slug": "gca",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "jade": {
+        "slug": "jade",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "26.4.3+fabric"
+      },
+      "jei": {
+        "slug": "jei",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "krypton": {
+        "slug": "krypton",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "let-me-click-and-send-for-server": {
+        "slug": "let-me-click-and-send-for-server",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "litematica-server-paster": {
+        "slug": "litematica-server-paster",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "lithium": {
+        "slug": "lithium",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "mc26.4-0.27.1-fabric"
+      },
+      "mezzconfig": {
+        "slug": "mezzconfig",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "0.7.5"
+      },
+      "no-chat-reports": {
+        "slug": "no-chat-reports",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "Fabric-MC26.4-v2.22.0"
+      },
+      "resourceful-config": {
+        "slug": "resourceful-config",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "7.0.0"
+      },
+      "scalablelux": {
+        "slug": "scalablelux",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "0.3.0-alpha.0.11+26.4.1"
+      },
+      "servux": {
+        "slug": "servux",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "0.13.1"
+      },
+      "spark": {
+        "slug": "spark",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "structure-layout-optimizer": {
+        "slug": "structure-layout-optimizer",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "1.1.6+26.4-fabric"
+      },
+      "syncmatica": {
+        "slug": "syncmatica",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "0.3.21"
+      },
+      "vmp-fabric": {
+        "slug": "vmp-fabric",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "0.2.0+beta.7.239+26.4"
+      },
+      "worldedit": {
+        "slug": "worldedit",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "xaeros-minimap": {
+        "slug": "xaeros-minimap",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
+      "xaeros-world-map": {
+        "slug": "xaeros-world-map",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
       },
       "zconfig": {
         "slug": "zconfig",
