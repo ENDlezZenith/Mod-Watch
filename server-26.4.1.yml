@@ -1,0 +1,39 @@
+# One file per mod list. Copy this file to add another.
+loader: fabric # fabric, neoforge, forge, or quilt
+target: "26.4" # "latest" or a fixed version like "26.4"
+preferred_method: modrinth # modrinth or curseforge
+
+mods:
+  - appleskin
+  - bluemap
+  - carpet
+  - carpet-org-addition
+  - carpet-tis-addition
+  - chunky
+  - c2me-fabric
+  - fabric-api
+  - fabricproxy-lite
+  - zfastnoise
+  - zfastsurface
+  - ferrite-core
+  - jade
+  - jei
+  - krypton
+  - let-me-click-and-send-for-server
+  - litematica-server-paster
+  - lithium
+  - zmaterial-rule-compiler
+  - mezzconfig
+  - no-chat-reports
+  - resourceful-config
+  - scalablelux
+  - servux
+  - structure-layout-optimizer
+  - syncmatica
+  - vmp-fabric
+  - worldedit
+  - xaeros-minimap
+  - xaeros-world-map
+  - zconfig
+  - gca
+  - spark

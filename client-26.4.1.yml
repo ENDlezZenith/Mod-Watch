@@ -1,0 +1,71 @@
+# One file per mod list. Copy this file to add another.
+loader: fabric # fabric, neoforge, forge, or quilt
+target: "26.4" # "latest" or a fixed version like "26.4"
+preferred_method: modrinth # modrinth or curseforge
+
+mods:
+  - appleskin
+  - better-mount-hud
+  - bettergrassify
+  - cape-provider
+  - carpet
+  - carpet-org-addition
+  - carpet-tis-addition
+  - chat-heads
+  - chloride
+  - chunky
+  - client-commands
+  - cloth-config
+  - commandkeys
+  - c2me-fabric
+  - continuity
+  - controlling
+  - enhanced-attack-indicator-reborn
+  - fabric-api
+  - zfastnoise
+  - zfastsurface
+  - fastquit
+  - ferrite-core
+  - immediatelyfast
+  - inventoryhudplus
+  - inventory-management
+  - iris
+  - item-scroller
+  - ixeris
+  - jade
+  - jei
+  - krypton
+  - language-reload
+  - let-me-click-and-send
+  - litematica
+  - litematica-server-paster
+  - lithium
+  - malilib
+  - zmaterial-rule-compiler
+  - mezzconfig
+  - mezzconfiggui
+  - minihud
+  - modmenu
+  - neat
+  - no-chat-reports
+  - paginatedadvancements
+  - ping-view
+  - placeholder-api
+  - rrls
+  - replaymod
+  - resourceful-config
+  - scalablelux
+  - searchables
+  - sodium
+  - structure-layout-optimizer
+  - syncmatica
+  - tweakermore
+  - tweakeroo
+  - vmp-fabric
+  - worldedit
+  - worldedit-cui
+  - xaeros-minimap
+  - xaeros-world-map
+  - zconfig
+  - gca
+  - spark
