@@ -11,8 +11,8 @@
       "appleskin": {
         "slug": "appleskin",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "3.0.10+mc26.4"
       },
       "better-mount-hud": {
         "slug": "better-mount-hud",
@@ -90,7 +90,7 @@
         "slug": "commandkeys",
         "source": "modrinth",
         "status": "ready",
-        "version": "3.105.0-beta.3+26.4"
+        "version": "3.106.0+26.4.1"
       },
       "continuity": {
         "slug": "continuity",
@@ -162,7 +162,7 @@
         "slug": "item-scroller",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.34.1"
+        "version": "0.34.2"
       },
       "ixeris": {
         "slug": "ixeris",
@@ -204,7 +204,7 @@
         "slug": "litematica",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.30.0"
+        "version": "0.30.1"
       },
       "litematica-server-paster": {
         "slug": "litematica-server-paster",
@@ -222,7 +222,7 @@
         "slug": "malilib",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.31.0"
+        "version": "0.31.1"
       },
       "mezzconfig": {
         "slug": "mezzconfig",
@@ -240,7 +240,7 @@
         "slug": "minihud",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.42.0"
+        "version": "0.42.1"
       },
       "modmenu": {
         "slug": "modmenu",
@@ -293,8 +293,8 @@
       "rrls": {
         "slug": "rrls",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "5.3.0+mc26.4.1"
       },
       "scalablelux": {
         "slug": "scalablelux",
@@ -342,7 +342,7 @@
         "slug": "tweakeroo",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.31.1"
+        "version": "0.31.2"
       },
       "vmp-fabric": {
         "slug": "vmp-fabric",
@@ -412,8 +412,8 @@
       "appleskin": {
         "slug": "appleskin",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "3.0.10+mc26.4"
       },
       "bluemap": {
         "slug": "bluemap",
@@ -539,7 +539,7 @@
         "slug": "servux",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.13.0"
+        "version": "0.13.1"
       },
       "spark": {
         "slug": "spark",
