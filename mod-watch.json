@@ -71,8 +71,8 @@
       "chunky": {
         "slug": "chunky",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "1.5.123"
       },
       "client-commands": {
         "slug": "client-commands",
@@ -275,8 +275,8 @@
       "placeholder-api": {
         "slug": "placeholder-api",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "3.3.0+26.4"
       },
       "replaymod": {
         "slug": "replaymod",
@@ -473,7 +473,7 @@
         "slug": "chunky",
         "source": "modrinth",
         "status": "ready",
-        "version": "1.5.120"
+        "version": "1.5.123"
       },
       "client-commands": {
         "slug": "client-commands",
@@ -849,8 +849,8 @@
       "chunky": {
         "slug": "chunky",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "1.5.123"
       },
       "fabric-api": {
         "slug": "fabric-api",
@@ -1059,7 +1059,7 @@
         "slug": "chunky",
         "source": "modrinth",
         "status": "ready",
-        "version": "1.5.120"
+        "version": "1.5.123"
       },
       "fabric-api": {
         "slug": "fabric-api",
