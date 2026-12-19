@@ -305,8 +305,8 @@
       "searchables": {
         "slug": "searchables",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "1.0.1"
       },
       "sodium": {
         "slug": "sodium",
