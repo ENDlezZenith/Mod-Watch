@@ -101,8 +101,8 @@
       "controlling": {
         "slug": "controlling",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "26.4.1"
       },
       "enhanced-attack-indicator-reborn": {
         "slug": "enhanced-attack-indicator-reborn",
@@ -246,7 +246,7 @@
         "slug": "modmenu",
         "source": "modrinth",
         "status": "ready",
-        "version": "22.0.0-rc.2"
+        "version": "22.0.0-rc.3"
       },
       "neat": {
         "slug": "neat",
@@ -353,26 +353,26 @@
       "worldedit": {
         "slug": "worldedit",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "7.4.7-beta-01"
       },
       "worldedit-cui": {
         "slug": "worldedit-cui",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "26.4+01"
       },
       "xaeros-minimap": {
         "slug": "xaeros-minimap",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "fabric-26.4-26.6.4"
       },
       "xaeros-world-map": {
         "slug": "xaeros-world-map",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "fabric-26.4-1.47.5"
       },
       "zconfig": {
         "slug": "zconfig",
@@ -647,7 +647,7 @@
         "slug": "modmenu",
         "source": "modrinth",
         "status": "ready",
-        "version": "22.0.0-rc.2"
+        "version": "22.0.0-rc.3"
       },
       "neat": {
         "slug": "neat",
@@ -861,8 +861,8 @@
       "fabricproxy-lite": {
         "slug": "fabricproxy-lite",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "v2.13.0"
       },
       "ferrite-core": {
         "slug": "ferrite-core",
@@ -969,20 +969,20 @@
       "worldedit": {
         "slug": "worldedit",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "7.4.7-beta-01"
       },
       "xaeros-minimap": {
         "slug": "xaeros-minimap",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "fabric-26.4-26.6.4"
       },
       "xaeros-world-map": {
         "slug": "xaeros-world-map",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "fabric-26.4-1.47.5"
       },
       "zconfig": {
         "slug": "zconfig",
