@@ -41,8 +41,8 @@
       "carpet": {
         "slug": "carpet",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "26.4.1"
       },
       "carpet-org-addition": {
         "slug": "carpet-org-addition",
@@ -53,8 +53,8 @@
       "carpet-tis-addition": {
         "slug": "carpet-tis-addition",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "v1.85.2-mc26.4.1"
       },
       "chat-heads": {
         "slug": "chat-heads",
@@ -324,7 +324,7 @@
         "slug": "structure-layout-optimizer",
         "source": "modrinth",
         "status": "ready",
-        "version": "1.1.6+26.4-fabric"
+        "version": "1.1.7+26.4.1-fabric"
       },
       "syncmatica": {
         "slug": "syncmatica",
@@ -348,7 +348,7 @@
         "slug": "vmp-fabric",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.2.0+beta.7.239+26.4"
+        "version": "0.2.0+beta.7.241+26.4.1"
       },
       "worldedit": {
         "slug": "worldedit",
@@ -443,7 +443,7 @@
         "slug": "carpet",
         "source": "modrinth",
         "status": "ready",
-        "version": "26.4"
+        "version": "26.4.1"
       },
       "carpet-org-addition": {
         "slug": "carpet-org-addition",
@@ -455,7 +455,7 @@
         "slug": "carpet-tis-addition",
         "source": "modrinth",
         "status": "ready",
-        "version": "v1.85.1-mc26.4"
+        "version": "v1.85.2-mc26.4.1"
       },
       "chat-heads": {
         "slug": "chat-heads",
@@ -581,7 +581,7 @@
         "slug": "jei",
         "source": "modrinth",
         "status": "ready",
-        "version": "32.5.0.14"
+        "version": "32.5.0.15"
       },
       "krypton": {
         "slug": "krypton",
@@ -725,7 +725,7 @@
         "slug": "structure-layout-optimizer",
         "source": "modrinth",
         "status": "ready",
-        "version": "1.1.6+26.4-fabric"
+        "version": "1.1.7+26.4.1-fabric"
       },
       "syncmatica": {
         "slug": "syncmatica",
@@ -749,7 +749,7 @@
         "slug": "vmp-fabric",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.2.0+beta.7.239+26.4"
+        "version": "0.2.0+beta.7.240+26.4"
       },
       "worldedit": {
         "slug": "worldedit",
@@ -831,8 +831,8 @@
       "carpet": {
         "slug": "carpet",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "26.4.1"
       },
       "carpet-org-addition": {
         "slug": "carpet-org-addition",
@@ -843,8 +843,8 @@
       "carpet-tis-addition": {
         "slug": "carpet-tis-addition",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "v1.85.2-mc26.4.1"
       },
       "chunky": {
         "slug": "chunky",
@@ -952,7 +952,7 @@
         "slug": "structure-layout-optimizer",
         "source": "modrinth",
         "status": "ready",
-        "version": "1.1.6+26.4-fabric"
+        "version": "1.1.7+26.4.1-fabric"
       },
       "syncmatica": {
         "slug": "syncmatica",
@@ -964,7 +964,7 @@
         "slug": "vmp-fabric",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.2.0+beta.7.239+26.4"
+        "version": "0.2.0+beta.7.241+26.4.1"
       },
       "worldedit": {
         "slug": "worldedit",
@@ -1041,7 +1041,7 @@
         "slug": "carpet",
         "source": "modrinth",
         "status": "ready",
-        "version": "26.4"
+        "version": "26.4.1"
       },
       "carpet-org-addition": {
         "slug": "carpet-org-addition",
@@ -1053,7 +1053,7 @@
         "slug": "carpet-tis-addition",
         "source": "modrinth",
         "status": "ready",
-        "version": "v1.85.1-mc26.4"
+        "version": "v1.85.2-mc26.4.1"
       },
       "chunky": {
         "slug": "chunky",
@@ -1095,7 +1095,7 @@
         "slug": "jei",
         "source": "modrinth",
         "status": "ready",
-        "version": "32.5.0.14"
+        "version": "32.5.0.15"
       },
       "krypton": {
         "slug": "krypton",
@@ -1161,7 +1161,7 @@
         "slug": "structure-layout-optimizer",
         "source": "modrinth",
         "status": "ready",
-        "version": "1.1.6+26.4-fabric"
+        "version": "1.1.7+26.4.1-fabric"
       },
       "syncmatica": {
         "slug": "syncmatica",
@@ -1173,7 +1173,7 @@
         "slug": "vmp-fabric",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.2.0+beta.7.239+26.4"
+        "version": "0.2.0+beta.7.240+26.4"
       },
       "worldedit": {
         "slug": "worldedit",
