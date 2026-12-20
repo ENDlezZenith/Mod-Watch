@@ -819,8 +819,8 @@
       "bluemap": {
         "slug": "bluemap",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "5.31-fabric"
       },
       "c2me-fabric": {
         "slug": "c2me-fabric",
