@@ -179,8 +179,8 @@
       "jei": {
         "slug": "jei",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "32.5.0.17"
       },
       "krypton": {
         "slug": "krypton",
@@ -228,7 +228,7 @@
         "slug": "mezzconfig",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.7.5"
+        "version": "0.7.6"
       },
       "mezzconfiggui": {
         "slug": "mezzconfiggui",
@@ -581,7 +581,7 @@
         "slug": "jei",
         "source": "modrinth",
         "status": "ready",
-        "version": "32.5.0.15"
+        "version": "32.5.0.17"
       },
       "krypton": {
         "slug": "krypton",
@@ -629,7 +629,7 @@
         "slug": "mezzconfig",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.7.5"
+        "version": "0.7.6"
       },
       "mezzconfiggui": {
         "slug": "mezzconfiggui",
@@ -885,8 +885,8 @@
       "jei": {
         "slug": "jei",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "32.5.0.17"
       },
       "krypton": {
         "slug": "krypton",
@@ -916,7 +916,7 @@
         "slug": "mezzconfig",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.7.5"
+        "version": "0.7.6"
       },
       "no-chat-reports": {
         "slug": "no-chat-reports",
@@ -1095,7 +1095,7 @@
         "slug": "jei",
         "source": "modrinth",
         "status": "ready",
-        "version": "32.5.0.15"
+        "version": "32.5.0.17"
       },
       "krypton": {
         "slug": "krypton",
@@ -1125,7 +1125,7 @@
         "slug": "mezzconfig",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.7.5"
+        "version": "0.7.6"
       },
       "no-chat-reports": {
         "slug": "no-chat-reports",
