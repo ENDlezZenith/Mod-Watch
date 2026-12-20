@@ -83,8 +83,8 @@
       "cloth-config": {
         "slug": "cloth-config",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "26.4.173+fabric"
       },
       "commandkeys": {
         "slug": "commandkeys",
@@ -335,8 +335,8 @@
       "tweakermore": {
         "slug": "tweakermore",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "v3.35.0-mc26.4.1"
       },
       "tweakeroo": {
         "slug": "tweakeroo",
@@ -737,7 +737,7 @@
         "slug": "tweakermore",
         "source": "modrinth",
         "status": "ready",
-        "version": "v3.34.0-mc26.4"
+        "version": "v3.35.0-mc26.4.1"
       },
       "tweakeroo": {
         "slug": "tweakeroo",
