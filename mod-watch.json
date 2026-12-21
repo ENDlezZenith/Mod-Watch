@@ -95,8 +95,8 @@
       "continuity": {
         "slug": "continuity",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "3.0.1+26.3"
       },
       "controlling": {
         "slug": "controlling",
@@ -496,8 +496,8 @@
       "continuity": {
         "slug": "continuity",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "3.0.1+26.3"
       },
       "controlling": {
         "slug": "controlling",
