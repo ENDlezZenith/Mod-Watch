@@ -248,6 +248,12 @@
         "status": "ready",
         "version": "22.0.0-rc.3"
       },
+      "more-statistics": {
+        "slug": "more-statistics",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
       "neat": {
         "slug": "neat",
         "source": "modrinth",
@@ -373,30 +379,6 @@
         "source": "modrinth",
         "status": "ready",
         "version": "fabric-26.4-1.47.5"
-      },
-      "zconfig": {
-        "slug": "zconfig",
-        "source": "modrinth",
-        "status": "waiting",
-        "version": ""
-      },
-      "zfastnoise": {
-        "slug": "zfastnoise",
-        "source": "modrinth",
-        "status": "waiting",
-        "version": ""
-      },
-      "zfastsurface": {
-        "slug": "zfastsurface",
-        "source": "modrinth",
-        "status": "waiting",
-        "version": ""
-      },
-      "zmaterial-rule-compiler": {
-        "slug": "zmaterial-rule-compiler",
-        "source": "modrinth",
-        "status": "waiting",
-        "version": ""
       }
     }
   },
@@ -649,6 +631,12 @@
         "status": "ready",
         "version": "22.0.0-rc.3"
       },
+      "more-statistics": {
+        "slug": "more-statistics",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "v2.4.0-mc26.4"
+      },
       "neat": {
         "slug": "neat",
         "source": "modrinth",
@@ -774,30 +762,6 @@
         "source": "modrinth",
         "status": "ready",
         "version": "fabric-26.4-1.47.5"
-      },
-      "zconfig": {
-        "slug": "zconfig",
-        "source": "modrinth",
-        "status": "waiting",
-        "version": ""
-      },
-      "zfastnoise": {
-        "slug": "zfastnoise",
-        "source": "modrinth",
-        "status": "waiting",
-        "version": ""
-      },
-      "zfastsurface": {
-        "slug": "zfastsurface",
-        "source": "modrinth",
-        "status": "waiting",
-        "version": ""
-      },
-      "zmaterial-rule-compiler": {
-        "slug": "zmaterial-rule-compiler",
-        "source": "modrinth",
-        "status": "waiting",
-        "version": ""
       }
     }
   },
@@ -851,6 +815,12 @@
         "source": "modrinth",
         "status": "ready",
         "version": "1.5.123"
+      },
+      "client-commands": {
+        "slug": "client-commands",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "2.17.2"
       },
       "fabric-api": {
         "slug": "fabric-api",
@@ -918,6 +888,12 @@
         "status": "ready",
         "version": "0.7.6"
       },
+      "more-statistics": {
+        "slug": "more-statistics",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
       "no-chat-reports": {
         "slug": "no-chat-reports",
         "source": "modrinth",
@@ -972,6 +948,12 @@
         "status": "ready",
         "version": "7.4.7-beta-01"
       },
+      "worldedit-hang-fix": {
+        "slug": "worldedit-hang-fix",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
       "xaeros-minimap": {
         "slug": "xaeros-minimap",
         "source": "modrinth",
@@ -983,30 +965,6 @@
         "source": "modrinth",
         "status": "ready",
         "version": "fabric-26.4-1.47.5"
-      },
-      "zconfig": {
-        "slug": "zconfig",
-        "source": "modrinth",
-        "status": "waiting",
-        "version": ""
-      },
-      "zfastnoise": {
-        "slug": "zfastnoise",
-        "source": "modrinth",
-        "status": "waiting",
-        "version": ""
-      },
-      "zfastsurface": {
-        "slug": "zfastsurface",
-        "source": "modrinth",
-        "status": "waiting",
-        "version": ""
-      },
-      "zmaterial-rule-compiler": {
-        "slug": "zmaterial-rule-compiler",
-        "source": "modrinth",
-        "status": "waiting",
-        "version": ""
       }
     }
   },
@@ -1060,6 +1018,12 @@
         "source": "modrinth",
         "status": "ready",
         "version": "1.5.123"
+      },
+      "client-commands": {
+        "slug": "client-commands",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "2.17.2"
       },
       "fabric-api": {
         "slug": "fabric-api",
@@ -1127,6 +1091,12 @@
         "status": "ready",
         "version": "0.7.6"
       },
+      "more-statistics": {
+        "slug": "more-statistics",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "v2.4.0-mc26.4"
+      },
       "no-chat-reports": {
         "slug": "no-chat-reports",
         "source": "modrinth",
@@ -1181,6 +1151,12 @@
         "status": "ready",
         "version": "7.4.7-beta-01"
       },
+      "worldedit-hang-fix": {
+        "slug": "worldedit-hang-fix",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "v1.0.5-mc26.1.2"
+      },
       "xaeros-minimap": {
         "slug": "xaeros-minimap",
         "source": "modrinth",
@@ -1192,30 +1168,6 @@
         "source": "modrinth",
         "status": "ready",
         "version": "fabric-26.4-1.47.5"
-      },
-      "zconfig": {
-        "slug": "zconfig",
-        "source": "modrinth",
-        "status": "waiting",
-        "version": ""
-      },
-      "zfastnoise": {
-        "slug": "zfastnoise",
-        "source": "modrinth",
-        "status": "waiting",
-        "version": ""
-      },
-      "zfastsurface": {
-        "slug": "zfastsurface",
-        "source": "modrinth",
-        "status": "waiting",
-        "version": ""
-      },
-      "zmaterial-rule-compiler": {
-        "slug": "zmaterial-rule-compiler",
-        "source": "modrinth",
-        "status": "waiting",
-        "version": ""
       }
     }
   }
