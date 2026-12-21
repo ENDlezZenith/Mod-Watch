@@ -7,6 +7,7 @@ mods:
   - appleskin
   - better-mount-hud
   - bettergrassify
+  - c2me-fabric
   - cape-provider
   - carpet
   - carpet-org-addition
@@ -17,18 +18,16 @@ mods:
   - client-commands
   - cloth-config
   - commandkeys
-  - c2me-fabric
   - continuity
   - controlling
   - enhanced-attack-indicator-reborn
   - fabric-api
-  - zfastnoise
-  - zfastsurface
   - fastquit
   - ferrite-core
+  - gca
   - immediatelyfast
-  - inventoryhudplus
   - inventory-management
+  - inventoryhudplus
   - iris
   - item-scroller
   - ixeris
@@ -41,22 +40,23 @@ mods:
   - litematica-server-paster
   - lithium
   - malilib
-  - zmaterial-rule-compiler
   - mezzconfig
   - mezzconfiggui
   - minihud
   - modmenu
+  - more-statistics
   - neat
   - no-chat-reports
   - paginatedadvancements
   - ping-view
   - placeholder-api
-  - rrls
   - replaymod
   - resourceful-config
+  - rrls
   - scalablelux
   - searchables
   - sodium
+  - spark
   - structure-layout-optimizer
   - syncmatica
   - tweakermore
@@ -66,6 +66,3 @@ mods:
   - worldedit-cui
   - xaeros-minimap
   - xaeros-world-map
-  - zconfig
-  - gca
-  - spark

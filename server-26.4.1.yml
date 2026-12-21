@@ -6,34 +6,33 @@ preferred_method: modrinth # modrinth or curseforge
 mods:
   - appleskin
   - bluemap
+  - c2me-fabric
   - carpet
   - carpet-org-addition
   - carpet-tis-addition
   - chunky
-  - c2me-fabric
+  - client-commands
   - fabric-api
   - fabricproxy-lite
-  - zfastnoise
-  - zfastsurface
   - ferrite-core
+  - gca
   - jade
   - jei
   - krypton
   - let-me-click-and-send-for-server
   - litematica-server-paster
   - lithium
-  - zmaterial-rule-compiler
   - mezzconfig
+  - more-statistics
   - no-chat-reports
   - resourceful-config
   - scalablelux
   - servux
+  - spark
   - structure-layout-optimizer
   - syncmatica
   - vmp-fabric
   - worldedit
+  - worldedit-hang-fix
   - xaeros-minimap
   - xaeros-world-map
-  - zconfig
-  - gca
-  - spark
