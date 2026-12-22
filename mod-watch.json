@@ -275,8 +275,8 @@
       "ping-view": {
         "slug": "ping-view",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "1.8"
       },
       "placeholder-api": {
         "slug": "placeholder-api",
