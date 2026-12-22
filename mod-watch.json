@@ -48,7 +48,7 @@
         "slug": "carpet-org-addition",
         "source": "modrinth",
         "status": "ready",
-        "version": "1.47.0"
+        "version": "1.47.1"
       },
       "carpet-tis-addition": {
         "slug": "carpet-tis-addition",
@@ -114,7 +114,7 @@
         "slug": "fabric-api",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.170.0+26.4.1"
+        "version": "0.170.1+26.4.1"
       },
       "fastquit": {
         "slug": "fastquit",
@@ -149,8 +149,8 @@
       "inventoryhudplus": {
         "slug": "inventoryhudplus",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "3.4.38"
       },
       "iris": {
         "slug": "iris",
@@ -431,7 +431,7 @@
         "slug": "carpet-org-addition",
         "source": "modrinth",
         "status": "ready",
-        "version": "1.47.0"
+        "version": "1.47.1"
       },
       "carpet-tis-addition": {
         "slug": "carpet-tis-addition",
@@ -497,7 +497,7 @@
         "slug": "fabric-api",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.170.0+26.4.1"
+        "version": "0.170.1+26.4.1"
       },
       "fastquit": {
         "slug": "fastquit",
@@ -713,7 +713,7 @@
         "slug": "structure-layout-optimizer",
         "source": "modrinth",
         "status": "ready",
-        "version": "1.1.7+26.4.1-fabric"
+        "version": "1.1.8+26.4-fabric"
       },
       "syncmatica": {
         "slug": "syncmatica",
@@ -802,7 +802,7 @@
         "slug": "carpet-org-addition",
         "source": "modrinth",
         "status": "ready",
-        "version": "1.47.0"
+        "version": "1.47.1"
       },
       "carpet-tis-addition": {
         "slug": "carpet-tis-addition",
@@ -826,7 +826,7 @@
         "slug": "fabric-api",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.170.0+26.4.1"
+        "version": "0.170.1+26.4.1"
       },
       "fabricproxy-lite": {
         "slug": "fabricproxy-lite",
@@ -1005,7 +1005,7 @@
         "slug": "carpet-org-addition",
         "source": "modrinth",
         "status": "ready",
-        "version": "1.47.0"
+        "version": "1.47.1"
       },
       "carpet-tis-addition": {
         "slug": "carpet-tis-addition",
@@ -1029,7 +1029,7 @@
         "slug": "fabric-api",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.170.0+26.4.1"
+        "version": "0.170.1+26.4.1"
       },
       "fabricproxy-lite": {
         "slug": "fabricproxy-lite",
@@ -1131,7 +1131,7 @@
         "slug": "structure-layout-optimizer",
         "source": "modrinth",
         "status": "ready",
-        "version": "1.1.7+26.4.1-fabric"
+        "version": "1.1.8+26.4-fabric"
       },
       "syncmatica": {
         "slug": "syncmatica",
