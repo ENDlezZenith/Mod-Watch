@@ -5,22 +5,21 @@ preferred_method: modrinth # modrinth or curseforge
 
 mods:
   - appleskin
+  - better-advancements
+  - better-block-entities
   - better-mount-hud
-  - bettergrassify
   - c2me-fabric
   - cape-provider
   - carpet
   - carpet-org-addition
   - carpet-tis-addition
   - chat-heads
-  - chloride
   - chunky
   - client-commands
   - cloth-config
   - commandkeys
   - continuity
   - controlling
-  - enhanced-attack-indicator-reborn
   - fabric-api
   - fastquit
   - ferrite-core
@@ -34,6 +33,8 @@ mods:
   - jade
   - jei
   - krypton
+  - lambdabettergrass
+  - lambdynamiclights
   - language-reload
   - let-me-click-and-send
   - litematica
@@ -47,17 +48,18 @@ mods:
   - more-statistics
   - neat
   - no-chat-reports
-  - paginatedadvancements
+  - no-chat-restrictions
   - ping-view
   - placeholder-api
+  - reeses-sodium-options
   - replaymod
-  - resourceful-config
   - rrls
   - scalablelux
   - searchables
   - sodium
+  - sodium-extra
+  - sodium-shadowy-path-blocks
   - spark
-  - structure-layout-optimizer
   - syncmatica
   - tweakermore
   - tweakeroo
