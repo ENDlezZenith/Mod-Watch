@@ -341,8 +341,8 @@
       "spark": {
         "slug": "spark",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "1.10.203-fabric"
       },
       "syncmatica": {
         "slug": "syncmatica",
@@ -737,7 +737,7 @@
         "slug": "spark",
         "source": "modrinth",
         "status": "ready",
-        "version": "1.10.201-fabric"
+        "version": "1.10.203-fabric"
       },
       "syncmatica": {
         "slug": "syncmatica",
@@ -933,8 +933,8 @@
       "spark": {
         "slug": "spark",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "1.10.203-fabric"
       },
       "syncmatica": {
         "slug": "syncmatica",
@@ -1113,7 +1113,7 @@
         "slug": "spark",
         "source": "modrinth",
         "status": "ready",
-        "version": "1.10.201-fabric"
+        "version": "1.10.203-fabric"
       },
       "syncmatica": {
         "slug": "syncmatica",
