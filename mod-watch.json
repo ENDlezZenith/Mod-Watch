@@ -24,7 +24,7 @@
         "slug": "better-block-entities",
         "source": "modrinth",
         "status": "ready",
-        "version": "1.5.0+mc26.4"
+        "version": "1.5.1+mc26.4"
       },
       "c2me-fabric": {
         "slug": "c2me-fabric",
@@ -383,7 +383,7 @@
         "slug": "better-block-entities",
         "source": "modrinth",
         "status": "ready",
-        "version": "1.5.0+mc26.4"
+        "version": "1.5.1+mc26.4"
       },
       "c2me-fabric": {
         "slug": "c2me-fabric",
