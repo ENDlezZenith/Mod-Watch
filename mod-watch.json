@@ -26,12 +26,6 @@
         "status": "ready",
         "version": "1.5.0+mc26.4"
       },
-      "better-mount-hud": {
-        "slug": "better-mount-hud",
-        "source": "modrinth",
-        "status": "waiting",
-        "version": ""
-      },
       "c2me-fabric": {
         "slug": "c2me-fabric",
         "source": "modrinth",
@@ -110,12 +104,6 @@
         "status": "ready",
         "version": "0.170.1+26.4.1"
       },
-      "fastquit": {
-        "slug": "fastquit",
-        "source": "modrinth",
-        "status": "waiting",
-        "version": ""
-      },
       "ferrite-core": {
         "slug": "ferrite-core",
         "source": "modrinth",
@@ -132,7 +120,7 @@
         "slug": "immediatelyfast",
         "source": "modrinth",
         "status": "ready",
-        "version": "1.18.0+26.4-fabric"
+        "version": "1.18.1+26.4.1-fabric"
       },
       "inventory-management": {
         "slug": "inventory-management",
@@ -176,12 +164,6 @@
         "status": "ready",
         "version": "32.5.0.18"
       },
-      "krypton": {
-        "slug": "krypton",
-        "source": "modrinth",
-        "status": "waiting",
-        "version": ""
-      },
       "lambdabettergrass": {
         "slug": "lambdabettergrass",
         "source": "modrinth",
@@ -193,12 +175,6 @@
         "source": "modrinth",
         "status": "ready",
         "version": "4.14.1+26.4"
-      },
-      "language-reload": {
-        "slug": "language-reload",
-        "source": "modrinth",
-        "status": "waiting",
-        "version": ""
       },
       "let-me-click-and-send": {
         "slug": "let-me-click-and-send",
@@ -272,12 +248,6 @@
         "status": "ready",
         "version": "Fabric-MC26.4-v2.22.0"
       },
-      "no-chat-restrictions": {
-        "slug": "no-chat-restrictions",
-        "source": "modrinth",
-        "status": "ready",
-        "version": "Fabric-MC26.4-v1.5.0"
-      },
       "ping-view": {
         "slug": "ping-view",
         "source": "modrinth",
@@ -295,12 +265,6 @@
         "source": "modrinth",
         "status": "ready",
         "version": "mc26.4-2.2.9+fabric"
-      },
-      "replaymod": {
-        "slug": "replaymod",
-        "source": "modrinth",
-        "status": "waiting",
-        "version": ""
       },
       "rrls": {
         "slug": "rrls",
@@ -421,12 +385,6 @@
         "status": "ready",
         "version": "1.5.0+mc26.4"
       },
-      "better-mount-hud": {
-        "slug": "better-mount-hud",
-        "source": "modrinth",
-        "status": "waiting",
-        "version": ""
-      },
       "c2me-fabric": {
         "slug": "c2me-fabric",
         "source": "modrinth",
@@ -505,12 +463,6 @@
         "status": "ready",
         "version": "0.170.1+26.4.1"
       },
-      "fastquit": {
-        "slug": "fastquit",
-        "source": "modrinth",
-        "status": "waiting",
-        "version": ""
-      },
       "ferrite-core": {
         "slug": "ferrite-core",
         "source": "modrinth",
@@ -527,7 +479,7 @@
         "slug": "immediatelyfast",
         "source": "modrinth",
         "status": "ready",
-        "version": "1.18.0+26.4-fabric"
+        "version": "1.18.1+26.4.1-fabric"
       },
       "inventory-management": {
         "slug": "inventory-management",
@@ -571,12 +523,6 @@
         "status": "ready",
         "version": "32.5.0.18"
       },
-      "krypton": {
-        "slug": "krypton",
-        "source": "modrinth",
-        "status": "ready",
-        "version": "0.3.3"
-      },
       "lambdabettergrass": {
         "slug": "lambdabettergrass",
         "source": "modrinth",
@@ -588,12 +534,6 @@
         "source": "modrinth",
         "status": "ready",
         "version": "4.14.1+26.4"
-      },
-      "language-reload": {
-        "slug": "language-reload",
-        "source": "modrinth",
-        "status": "waiting",
-        "version": ""
       },
       "let-me-click-and-send": {
         "slug": "let-me-click-and-send",
@@ -667,12 +607,6 @@
         "status": "ready",
         "version": "Fabric-MC26.4-v2.22.0"
       },
-      "no-chat-restrictions": {
-        "slug": "no-chat-restrictions",
-        "source": "modrinth",
-        "status": "ready",
-        "version": "Fabric-MC26.4-v1.5.0"
-      },
       "ping-view": {
         "slug": "ping-view",
         "source": "modrinth",
@@ -690,12 +624,6 @@
         "source": "modrinth",
         "status": "ready",
         "version": "mc26.4-2.2.9+fabric"
-      },
-      "replaymod": {
-        "slug": "replaymod",
-        "source": "modrinth",
-        "status": "waiting",
-        "version": ""
       },
       "rrls": {
         "slug": "rrls",
@@ -864,6 +792,12 @@
         "status": "waiting",
         "version": ""
       },
+      "inventory-management": {
+        "slug": "inventory-management",
+        "source": "modrinth",
+        "status": "waiting",
+        "version": ""
+      },
       "jade": {
         "slug": "jade",
         "source": "modrinth",
@@ -875,12 +809,6 @@
         "source": "modrinth",
         "status": "ready",
         "version": "32.5.0.18"
-      },
-      "krypton": {
-        "slug": "krypton",
-        "source": "modrinth",
-        "status": "waiting",
-        "version": ""
       },
       "let-me-click-and-send-for-server": {
         "slug": "let-me-click-and-send-for-server",
@@ -1043,6 +971,12 @@
         "status": "ready",
         "version": "v2.12.11+build.107"
       },
+      "inventory-management": {
+        "slug": "inventory-management",
+        "source": "modrinth",
+        "status": "ready",
+        "version": "2.0.3+26.4-fabric"
+      },
       "jade": {
         "slug": "jade",
         "source": "modrinth",
@@ -1054,12 +988,6 @@
         "source": "modrinth",
         "status": "ready",
         "version": "32.5.0.18"
-      },
-      "krypton": {
-        "slug": "krypton",
-        "source": "modrinth",
-        "status": "ready",
-        "version": "0.3.3"
       },
       "let-me-click-and-send-for-server": {
         "slug": "let-me-click-and-send-for-server",
