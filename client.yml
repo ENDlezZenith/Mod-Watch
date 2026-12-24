@@ -7,7 +7,6 @@ mods:
   - appleskin
   - better-advancements
   - better-block-entities
-  - better-mount-hud
   - c2me-fabric
   - cape-provider
   - carpet
@@ -21,7 +20,6 @@ mods:
   - continuity
   - controlling
   - fabric-api
-  - fastquit
   - ferrite-core
   - gca
   - immediatelyfast
@@ -32,10 +30,8 @@ mods:
   - ixeris
   - jade
   - jei
-  - krypton
   - lambdabettergrass
   - lambdynamiclights
-  - language-reload
   - let-me-click-and-send
   - litematica
   - litematica-server-paster
@@ -48,11 +44,9 @@ mods:
   - more-statistics
   - neat
   - no-chat-reports
-  - no-chat-restrictions
   - ping-view
   - placeholder-api
   - reeses-sodium-options
-  - replaymod
   - rrls
   - scalablelux
   - searchables

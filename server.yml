@@ -15,9 +15,9 @@ mods:
   - fabricproxy-lite
   - ferrite-core
   - gca
+  - inventory-management
   - jade
   - jei
-  - krypton
   - let-me-click-and-send-for-server
   - litematica-server-paster
   - lithium
