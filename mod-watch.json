@@ -144,7 +144,7 @@
         "slug": "item-scroller",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.34.2"
+        "version": "0.34.3"
       },
       "ixeris": {
         "slug": "ixeris",
@@ -186,7 +186,7 @@
         "slug": "litematica",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.30.2"
+        "version": "0.30.3"
       },
       "litematica-server-paster": {
         "slug": "litematica-server-paster",
@@ -204,7 +204,7 @@
         "slug": "malilib",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.31.1"
+        "version": "0.31.2"
       },
       "mezzconfig": {
         "slug": "mezzconfig",
@@ -222,7 +222,7 @@
         "slug": "minihud",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.42.1"
+        "version": "0.42.2"
       },
       "modmenu": {
         "slug": "modmenu",
@@ -324,7 +324,7 @@
         "slug": "tweakeroo",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.31.2"
+        "version": "0.31.3"
       },
       "vmp-fabric": {
         "slug": "vmp-fabric",
@@ -503,7 +503,7 @@
         "slug": "item-scroller",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.34.2"
+        "version": "0.34.3"
       },
       "ixeris": {
         "slug": "ixeris",
@@ -545,7 +545,7 @@
         "slug": "litematica",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.30.2"
+        "version": "0.30.3"
       },
       "litematica-server-paster": {
         "slug": "litematica-server-paster",
@@ -563,7 +563,7 @@
         "slug": "malilib",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.31.1"
+        "version": "0.31.2"
       },
       "mezzconfig": {
         "slug": "mezzconfig",
@@ -581,7 +581,7 @@
         "slug": "minihud",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.42.1"
+        "version": "0.42.2"
       },
       "modmenu": {
         "slug": "modmenu",
@@ -683,7 +683,7 @@
         "slug": "tweakeroo",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.31.2"
+        "version": "0.31.3"
       },
       "vmp-fabric": {
         "slug": "vmp-fabric",
