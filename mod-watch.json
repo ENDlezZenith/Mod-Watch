@@ -60,7 +60,7 @@
         "slug": "chat-heads",
         "source": "modrinth",
         "status": "ready",
-        "version": "1.3.7"
+        "version": "1.3.8"
       },
       "chunky": {
         "slug": "chunky",
@@ -113,8 +113,8 @@
       "gca": {
         "slug": "gca",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "v2.12.12+build.108"
       },
       "immediatelyfast": {
         "slug": "immediatelyfast",
@@ -419,7 +419,7 @@
         "slug": "chat-heads",
         "source": "modrinth",
         "status": "ready",
-        "version": "1.3.7"
+        "version": "1.3.8"
       },
       "chunky": {
         "slug": "chunky",
@@ -473,7 +473,7 @@
         "slug": "gca",
         "source": "modrinth",
         "status": "ready",
-        "version": "v2.12.11+build.107"
+        "version": "v2.12.12+build.108"
       },
       "immediatelyfast": {
         "slug": "immediatelyfast",
@@ -789,8 +789,8 @@
       "gca": {
         "slug": "gca",
         "source": "modrinth",
-        "status": "waiting",
-        "version": ""
+        "status": "ready",
+        "version": "v2.12.12+build.108"
       },
       "inventory-management": {
         "slug": "inventory-management",
@@ -969,7 +969,7 @@
         "slug": "gca",
         "source": "modrinth",
         "status": "ready",
-        "version": "v2.12.11+build.107"
+        "version": "v2.12.12+build.108"
       },
       "inventory-management": {
         "slug": "inventory-management",
