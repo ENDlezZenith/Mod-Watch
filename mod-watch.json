@@ -348,13 +348,13 @@
         "slug": "xaeros-minimap",
         "source": "modrinth",
         "status": "ready",
-        "version": "fabric-26.4-26.6.4"
+        "version": "fabric-26.4.1-26.6.8"
       },
       "xaeros-world-map": {
         "slug": "xaeros-world-map",
         "source": "modrinth",
         "status": "ready",
-        "version": "fabric-26.4-1.47.5"
+        "version": "fabric-26.4.1-1.47.10"
       }
     }
   },
@@ -707,13 +707,13 @@
         "slug": "xaeros-minimap",
         "source": "modrinth",
         "status": "ready",
-        "version": "fabric-26.4-26.6.4"
+        "version": "fabric-26.4.1-26.6.8"
       },
       "xaeros-world-map": {
         "slug": "xaeros-world-map",
         "source": "modrinth",
         "status": "ready",
-        "version": "fabric-26.4-1.47.5"
+        "version": "fabric-26.4.1-1.47.10"
       }
     }
   },
@@ -886,13 +886,13 @@
         "slug": "xaeros-minimap",
         "source": "modrinth",
         "status": "ready",
-        "version": "fabric-26.4-26.6.4"
+        "version": "fabric-26.4.1-26.6.8"
       },
       "xaeros-world-map": {
         "slug": "xaeros-world-map",
         "source": "modrinth",
         "status": "ready",
-        "version": "fabric-26.4-1.47.5"
+        "version": "fabric-26.4.1-1.47.10"
       }
     }
   },
@@ -1065,13 +1065,13 @@
         "slug": "xaeros-minimap",
         "source": "modrinth",
         "status": "ready",
-        "version": "fabric-26.4-26.6.4"
+        "version": "fabric-26.4.1-26.6.8"
       },
       "xaeros-world-map": {
         "slug": "xaeros-world-map",
         "source": "modrinth",
         "status": "ready",
-        "version": "fabric-26.4-1.47.5"
+        "version": "fabric-26.4.1-1.47.10"
       }
     }
   }
