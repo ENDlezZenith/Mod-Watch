@@ -24,13 +24,13 @@
         "slug": "better-block-entities",
         "source": "modrinth",
         "status": "ready",
-        "version": "1.5.2+mc26.4"
+        "version": "1.5.3+mc26.4"
       },
       "c2me-fabric": {
         "slug": "c2me-fabric",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.4.2-alpha.0.175+26.4.1"
+        "version": "0.4.2-alpha.0.184+26.4.1"
       },
       "cape-provider": {
         "slug": "cape-provider",
@@ -383,7 +383,7 @@
         "slug": "better-block-entities",
         "source": "modrinth",
         "status": "ready",
-        "version": "1.5.2+mc26.4"
+        "version": "1.5.3+mc26.4"
       },
       "c2me-fabric": {
         "slug": "c2me-fabric",
@@ -742,7 +742,7 @@
         "slug": "c2me-fabric",
         "source": "modrinth",
         "status": "ready",
-        "version": "0.4.2-alpha.0.175+26.4.1"
+        "version": "0.4.2-alpha.0.184+26.4.1"
       },
       "carpet": {
         "slug": "carpet",
