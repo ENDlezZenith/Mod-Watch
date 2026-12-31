@@ -228,7 +228,7 @@
         "slug": "modmenu",
         "source": "modrinth",
         "status": "ready",
-        "version": "22.0.0-rc.3"
+        "version": "22.0.0"
       },
       "more-statistics": {
         "slug": "more-statistics",
@@ -264,7 +264,7 @@
         "slug": "reeses-sodium-options",
         "source": "modrinth",
         "status": "ready",
-        "version": "mc26.4-2.2.9+fabric"
+        "version": "mc26.4.1-2.3.0+fabric"
       },
       "rrls": {
         "slug": "rrls",
@@ -587,7 +587,7 @@
         "slug": "modmenu",
         "source": "modrinth",
         "status": "ready",
-        "version": "22.0.0-rc.3"
+        "version": "22.0.0"
       },
       "more-statistics": {
         "slug": "more-statistics",
@@ -623,7 +623,7 @@
         "slug": "reeses-sodium-options",
         "source": "modrinth",
         "status": "ready",
-        "version": "mc26.4-2.2.9+fabric"
+        "version": "mc26.4.1-2.3.0+fabric"
       },
       "rrls": {
         "slug": "rrls",
